@@ -7,8 +7,8 @@ class Genie < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/grahambrooks/genie/releases/download/v2026.11.1/genie-v2026.11.1-aarch64-apple-darwin.tar.gz"
-      sha256 "eb7a4073aeb5ea80c34e7c2534f3e8f2f320db4e380853f0c976fdce3edaf9b1"
+      url "https://github.com/grahambrooks/genie/archive/refs/tags/v2026.11.3.tar.gz"
+      sha256 "9b4548a4fdb7dbbc385e4c33822c71f7cb3c18f742f3d347cb7d9895e22a098b"
     end
     on_intel do
       url "https://github.com/grahambrooks/genie/releases/download/v2026.11.1/genie-v2026.11.1-x86_64-apple-darwin.tar.gz"
